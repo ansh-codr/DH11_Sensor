@@ -23,6 +23,6 @@ void loop() {
     Serial.print("Temperature: ");
     Serial.print(temperature);
     Serial.println("°C");
-    delay(2000);
+    delay(1000);
 }
 // write your code here
